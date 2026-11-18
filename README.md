@@ -6,20 +6,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/spiritcat) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-灵猫网络（SpiritCat）主打 **IPLC 专线**，采用 **VLESS 协议**，由海外团队运营。月付套餐从 **¥25、150GB/月**起；年付小包为 **¥85/年、45GB/月**，折合约 **¥7.08/月**。新人可使用 **9 折优惠码 `lingmao`**，**年付小包不支持**；服务介绍还列有流媒体、社交媒体、AI 工具解锁及企业直播定制。
-
 > [!NOTE]
 > **30 秒看懂灵猫网络(SpiritCat)**
 >
-> - **月付起步**：Small 套餐 ¥25/月、150GB/月；Big 套餐 ¥45/月、300GB/月。
-> - **最低年付**：年付小包 ¥85/年、45GB/月，折合约 ¥7.08/月，需一次支付全年费用。
-> - **线路与协议**：IPLC 专线，采用 VLESS 协议。
-> - **套餐规则**：所有套餐标注不限速、节点 ×1、不限制客户端，流量按订单日自动重置，也可购买加油包补充。
-> - **新人优惠**：9 折优惠码 `lingmao`，年付小包不支持，其他适用条件与实付金额以结算页为准。
-> - **配套服务**：支持企业直播定制，另可提供 Shadowrocket（小火箭）下载账号。
+> [访问官网](https://eoht.net/serve/airport/spiritcat) · [查看套餐与优惠码](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans) · [查看测速与解锁图](https://eoht.net/serve/airport/spiritcat#spiritcat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠码](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans) · [查看测速与解锁图](https://eoht.net/serve/airport/spiritcat#spiritcat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：Small 套餐 ¥25/月、150GB/月；年付小包 ¥85/年、45GB/月，需一次支付全年费用。
+> - **线路与使用**：IPLC 专线、VLESS 协议，通用订阅可导入兼容客户端；套餐标注节点 ×1、不限制客户端，流量按订单日每月重置，也可购买加油包补充。
+> - **新人优惠**：`lingmao` 享 9 折，**年付小包不支持**；其他适用条件与最终实付金额以结算页为准。
 >
+
+灵猫网络（SpiritCat）主打 **IPLC 专线**，采用 **VLESS 协议**，由海外团队运营。月付套餐从 **¥25、150GB/月**起；年付小包为 **¥85/年、45GB/月**，折合约 **¥7.08/月**。新人可使用 **9 折优惠码 `lingmao`**，**年付小包不支持**；服务介绍还列有流媒体、社交媒体、AI 工具解锁及企业直播定制。
 
 <a id="spiritcat-official-website"></a>
 
