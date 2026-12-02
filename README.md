@@ -9,7 +9,7 @@
 > [!NOTE]
 > **30 秒看懂灵猫网络(SpiritCat)**
 >
-> [访问官网](https://eoht.net/serve/airport/spiritcat) · [查看套餐与优惠码](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans) · [查看测速与解锁图](https://eoht.net/serve/airport/spiritcat#spiritcat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans) · [查看测速与解锁图](https://eoht.net/serve/airport/spiritcat#spiritcat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：Small 套餐 ¥25/月、150GB/月；年付小包 ¥85/年、45GB/月，需一次支付全年费用。
 > - **不限时流量包**：一次性购买，¥100 含 100GB，¥157 含 267GB，流量用完后重置享 9 折。
