@@ -12,9 +12,9 @@
 > <a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/spiritcat#spiritcat-vpn-plans) · [查看测速与解锁图](https://eoht.net/serve/airport/spiritcat#spiritcat-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：Small 套餐 ¥25/月、150GB/月；年付小包 ¥85/年、45GB/月，需一次支付全年费用。
+> - **新人优惠**：`lingmao` 享 9 折，适用的年付套餐按年付标价再打 9 折，**¥85 年付小包除外**。
 > - **不限时流量包**：一次性购买，¥100 含 100GB，¥157 含 267GB，流量用完后重置享 9 折。
 > - **线路与使用**：IPLC 专线、VLESS 协议，通用订阅可导入兼容客户端；套餐标注节点 ×1、不限制客户端。周期套餐按订单日每月重置流量，也可购买加油包补充。
-> - **新人优惠**：`lingmao` 享 9 折，适用的年付套餐按年付标价再打 9 折，**¥85 年付小包除外**。
 >
 
 灵猫网络（SpiritCat）主打 **IPLC 专线**，采用 **VLESS 协议**，由海外团队运营。月付套餐从 **¥25、150GB/月**起；年付小包为 **¥85/年、45GB/月**，折合约 **¥7.08/月**。新人可使用 **9 折优惠码 `lingmao`**，**年付小包不支持**；服务介绍还列有流媒体、社交媒体、AI 工具解锁及企业直播定制。
